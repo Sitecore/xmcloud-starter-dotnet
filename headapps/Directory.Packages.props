@@ -1,6 +1,6 @@
 <Project>
   <PropertyGroup>
-    <AspNetCoreSdkVersion>0.0.14</AspNetCoreSdkVersion>
+    <AspNetCoreSdkVersion>0.2.0</AspNetCoreSdkVersion>
   </PropertyGroup>
   <PropertyGroup>
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
