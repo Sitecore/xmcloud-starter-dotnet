@@ -14,7 +14,7 @@ This Github repository is a template that can be used to create your own reposit
 
 ## Prerequisites
 - Access to an Sitecore XM Cloud Environment
-- DotNet 8.0 (https://dotnet.microsoft.com/en-us/download)
+- DotNet 10.0 (https://dotnet.microsoft.com/en-us/download)
 
 ## Getting Started Guide
 > [!NOTE]
